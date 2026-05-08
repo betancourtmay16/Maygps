@@ -1,0 +1,23 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #0f172a;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+input, button {
+  border: none;
+  border-radius: 12px;
+  padding: 14px;
+}
+
+button {
+  cursor: pointer;
+  font-weight: bold;
+}
